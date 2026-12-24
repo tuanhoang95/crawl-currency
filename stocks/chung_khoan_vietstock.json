@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T21:43:11+07:00",
+  "last_updated": "2026-12-25T03:31:31+07:00",
   "source": "https://banggia.vietstock.vn",
   "source_id": "chung_khoan_vietstock",
   "currency": "VND",
@@ -5468,7 +5468,7 @@
       "product_id": "chung_khoan_vietstock_tht",
       "asset_type": "Chứng khoán",
       "symbol": "THT",
-      "product_name": "CTCP Than Hà Tu - Vinacomin",
+      "product_name": "CTCP Than Hà Tu - Vinacomin THT - Họp ĐHĐCĐ bất thường năm 2027 Ngày GD không hưởng quyền: 30/12/2026",
       "exchange": "HNX",
       "unit": "Cổ phiếu",
       "current": 7800,
@@ -5484,7 +5484,7 @@
       "change_percent": null,
       "currency": "VND",
       "price_unit": "VND/cổ phiếu",
-      "status": "normal",
+      "status": "has_event",
       "source": "https://banggia.vietstock.vn/bang-gia/hnx"
     },
     {
@@ -7538,7 +7538,7 @@
       "product_id": "chung_khoan_vietstock_bcm",
       "asset_type": "Chứng khoán",
       "symbol": "BCM",
-      "product_name": "Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex - CTCP",
+      "product_name": "Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex - CTCP BCM - Trả cổ tức năm 2025 bằng cổ phiếu, tỷ lệ 100:14 Ngày GD không hưởng quyền: 30/12/2026",
       "exchange": "HOSE",
       "unit": "Cổ phiếu",
       "current": 10000,
@@ -7554,7 +7554,7 @@
       "change_percent": -6,
       "currency": "VND",
       "price_unit": "VND/cổ phiếu",
-      "status": "normal",
+      "status": "has_event",
       "source": "https://banggia.vietstock.vn/bang-gia/hose"
     },
     {
@@ -8918,7 +8918,7 @@
       "product_id": "chung_khoan_vietstock_dhc",
       "asset_type": "Chứng khoán",
       "symbol": "DHC",
-      "product_name": "CTCP Đông Hải Bến Tre DHC - Trả cổ tức đợt 3/2026 bằng tiền, 1,000 đồng/CP Ngày GD không hưởng quyền: 24/12/2026",
+      "product_name": "CTCP Đông Hải Bến Tre",
       "exchange": "HOSE",
       "unit": "Cổ phiếu",
       "current": 12000,
@@ -8934,14 +8934,14 @@
       "change_percent": 1.5,
       "currency": "VND",
       "price_unit": "VND/cổ phiếu",
-      "status": "has_event",
+      "status": "normal",
       "source": "https://banggia.vietstock.vn/bang-gia/hose"
     },
     {
       "product_id": "chung_khoan_vietstock_dhg",
       "asset_type": "Chứng khoán",
       "symbol": "DHG",
-      "product_name": "CTCP Dược Hậu Giang DHG - Trả cổ tức đợt 1/2026 bằng tiền, 6,000 đồng/CP Ngày GD không hưởng quyền: 24/12/2026",
+      "product_name": "CTCP Dược Hậu Giang",
       "exchange": "HOSE",
       "unit": "Cổ phiếu",
       "current": 1400,
@@ -8957,7 +8957,7 @@
       "change_percent": -1.1,
       "currency": "VND",
       "price_unit": "VND/cổ phiếu",
-      "status": "has_event",
+      "status": "normal",
       "source": "https://banggia.vietstock.vn/bang-gia/hose"
     },
     {
@@ -16347,7 +16347,7 @@
       "product_id": "chung_khoan_vietstock_a32",
       "asset_type": "Chứng khoán",
       "symbol": "A32",
-      "product_name": "CTCP 32 A32 - Trả cổ tức đợt 1/2026 bằng tiền, 1,000 đồng/CP Ngày GD không hưởng quyền: 24/12/2026",
+      "product_name": "CTCP 32",
       "exchange": "UPCOM",
       "unit": "Cổ phiếu",
       "current": 28500,
@@ -16363,7 +16363,7 @@
       "change_percent": null,
       "currency": "VND",
       "price_unit": "VND/cổ phiếu",
-      "status": "has_event",
+      "status": "normal",
       "source": "https://banggia.vietstock.vn/bang-gia/upcom"
     },
     {
@@ -20464,7 +20464,7 @@
       "product_id": "chung_khoan_vietstock_dlr",
       "asset_type": "Chứng khoán",
       "symbol": "DLR",
-      "product_name": "CTCP Địa ốc Đà Lạt DLR - Niêm yết cổ phiếu bổ sung - 50,000,000 CP Ngày thực hiện: 24/12/2026",
+      "product_name": "CTCP Địa ốc Đà Lạt",
       "exchange": "UPCOM",
       "unit": "Cổ phiếu",
       "current": 12000,
@@ -20480,7 +20480,7 @@
       "change_percent": null,
       "currency": "VND",
       "price_unit": "VND/cổ phiếu",
-      "status": "has_event",
+      "status": "warning_or_suspended",
       "source": "https://banggia.vietstock.vn/bang-gia/upcom"
     },
     {
@@ -24857,7 +24857,7 @@
       "product_id": "chung_khoan_vietstock_l62",
       "asset_type": "Chứng khoán",
       "symbol": "L62",
-      "product_name": "CTCP Lilama 69-2 L62 - Họp ĐHĐCĐ bất thường năm 2027 Ngày GD không hưởng quyền: 24/12/2026",
+      "product_name": "CTCP Lilama 69-2",
       "exchange": "UPCOM",
       "unit": "Cổ phiếu",
       "current": 1600,
@@ -24873,7 +24873,7 @@
       "change_percent": null,
       "currency": "VND",
       "price_unit": "VND/cổ phiếu",
-      "status": "has_event",
+      "status": "warning_or_suspended",
       "source": "https://banggia.vietstock.vn/bang-gia/upcom"
     },
     {
@@ -28721,7 +28721,7 @@
       "product_id": "chung_khoan_vietstock_qhw",
       "asset_type": "Chứng khoán",
       "symbol": "QHW",
-      "product_name": "CTCP Nước khoáng Quảng Ninh",
+      "product_name": "CTCP Nước khoáng Quảng Ninh QHW - Lấy ý kiến cổ đông bằng văn bản năm 2026 Ngày GD không hưởng quyền: 30/12/2026",
       "exchange": "UPCOM",
       "unit": "Cổ phiếu",
       "current": 20000,
@@ -28737,7 +28737,7 @@
       "change_percent": -3.6,
       "currency": "VND",
       "price_unit": "VND/cổ phiếu",
-      "status": "normal",
+      "status": "has_event",
       "source": "https://banggia.vietstock.vn/bang-gia/upcom"
     },
     {
@@ -29319,7 +29319,7 @@
       "product_id": "chung_khoan_vietstock_sbm",
       "asset_type": "Chứng khoán",
       "symbol": "SBM",
-      "product_name": "CTCP Đầu tư Phát triển Bắc Minh",
+      "product_name": "CTCP Đầu tư Phát triển Bắc Minh SBM - Trả cổ tức đợt 3/2026 bằng tiền, 1,000 đồng/CP Ngày GD không hưởng quyền: 30/12/2026",
       "exchange": "UPCOM",
       "unit": "Cổ phiếu",
       "current": 29500,
@@ -29335,7 +29335,7 @@
       "change_percent": null,
       "currency": "VND",
       "price_unit": "VND/cổ phiếu",
-      "status": "normal",
+      "status": "has_event",
       "source": "https://banggia.vietstock.vn/bang-gia/upcom"
     },
     {
@@ -30952,7 +30952,7 @@
       "product_id": "chung_khoan_vietstock_tdb",
       "asset_type": "Chứng khoán",
       "symbol": "TDB",
-      "product_name": "CTCP Thủy điện Định Bình TDB - Trả cổ tức đợt 2/2026 bằng tiền, 1,500 đồng/CP Ngày GD không hưởng quyền: 24/12/2026",
+      "product_name": "CTCP Thủy điện Định Bình",
       "exchange": "UPCOM",
       "unit": "Cổ phiếu",
       "current": 37400,
@@ -30968,7 +30968,7 @@
       "change_percent": null,
       "currency": "VND",
       "price_unit": "VND/cổ phiếu",
-      "status": "has_event",
+      "status": "normal",
       "source": "https://banggia.vietstock.vn/bang-gia/upcom"
     },
     {
@@ -33919,7 +33919,7 @@
       "product_id": "chung_khoan_vietstock_vqc",
       "asset_type": "Chứng khoán",
       "symbol": "VQC",
-      "product_name": "CTCP Giám định - Vinacomin VQC - Họp ĐHĐCĐ bất thường năm 2027 Ngày GD không hưởng quyền: 24/12/2026",
+      "product_name": "CTCP Giám định - Vinacomin",
       "exchange": "UPCOM",
       "unit": "Cổ phiếu",
       "current": 10000,
@@ -33935,7 +33935,7 @@
       "change_percent": 1.5,
       "currency": "VND",
       "price_unit": "VND/cổ phiếu",
-      "status": "has_event",
+      "status": "normal",
       "source": "https://banggia.vietstock.vn/bang-gia/upcom"
     },
     {
